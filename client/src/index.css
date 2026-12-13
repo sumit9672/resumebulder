@@ -1,0 +1,42 @@
+body {
+  background-color: #f4f6f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-signin {
+  max-width: 480px;
+  padding: 1.5rem;
+}
+
+.tile-thumb {
+  width: 72px;
+  height: 72px;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.tile-thumb:hover {
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+
+.tile-thumb.active {
+  outline: 3px solid #0d6efd;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+  .a4-sheet {
+    margin: 0 !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    min-height: auto !important;
+  }
+}
